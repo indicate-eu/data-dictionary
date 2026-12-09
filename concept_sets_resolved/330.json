@@ -34,6 +34,15 @@
       "standardConcept": "S"
     },
     {
+      "conceptId": 3016055,
+      "conceptName": "Body temperature from Pediatric incubator",
+      "vocabularyId": "LOINC",
+      "domainId": "Measurement",
+      "conceptClassId": "Clinical Observation",
+      "conceptCode": "8309-7",
+      "standardConcept": "S"
+    },
+    {
       "conceptId": 3020891,
       "conceptName": "Body temperature",
       "vocabularyId": "LOINC",
