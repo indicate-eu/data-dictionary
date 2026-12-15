@@ -11699,5 +11699,16 @@
     "targetUnitConceptId": 44777590,
     "targetUnitCode": "cm[H2O]",
     "targetUnitName": "centimeter watercolumn"
+  },
+  {
+    "conceptId": 3007882,
+    "conceptName": "Calorie intake total",
+    "sourceUnitConceptId": 32962,
+    "sourceUnitCode": "kJ",
+    "sourceUnitName": "kilojoule",
+    "conversionFactor": 0.239006,
+    "targetUnitConceptId": 710194,
+    "targetUnitCode": "kcal",
+    "targetUnitName": "kilocalorie"
   }
 ]

@@ -1,0 +1,84 @@
+{
+  "id": 390,
+  "name": "Energy intake per hour",
+  "description": "Energy intake per hour — the energy actually delivered to the patient within one hour, by all routes; in kilocalories per hour (kcal/h).",
+  "version": "1.0.0",
+  "createdBy": "Gregor Lichtner",
+  "createdDate": "2026-12-15",
+  "modifiedBy": "Gregor Lichtner",
+  "modifiedDate": "2026-12-15",
+  "createdByTool": null,
+  "expression": {
+    "items": [
+      {
+        "concept": {
+          "conceptId": 3006227,
+          "conceptName": "Calorie intake total 1 hour",
+          "domainId": "Measurement",
+          "vocabularyId": "LOINC",
+          "conceptClassId": "Clinical Observation",
+          "standardConcept": "S",
+          "standardConceptCaption": "Standard",
+          "conceptCode": "9053-0",
+          "validStartDate": "1996-09-06",
+          "validEndDate": "2099-12-31",
+          "invalidReason": null,
+          "invalidReasonCaption": "Valid"
+        },
+        "isExcluded": false,
+        "includeDescendants": false,
+        "includeMapped": false
+      }
+    ]
+  },
+  "tags": [],
+  "metadata": {
+    "uniqueId": "73b01380-568c-4543-ba05-d334c26e5c77",
+    "organization": {
+      "created": {
+        "name": "INDICATE Consortium",
+        "url": "https://indicate-eu.org"
+      },
+      "current": {
+        "name": "INDICATE Consortium",
+        "url": "https://indicate-eu.org"
+      }
+    },
+    "sourceRepo": "https://github.com/indicate-eu/data-dictionary",
+    "reviewStatus": "pending_review",
+    "origin": null,
+    "translations": {
+      "en": {
+        "name": "Energy intake per hour",
+        "category": "Other",
+        "subcategory": "Nutrition",
+        "shortDescription": "Energy intake per hour — the energy actually delivered to the patient within one hour, by all routes; in kilocalories per hour (kcal/h).",
+        "longDescription": "## Definition & Clinical Context\n\nEnergy intake per hour is the amount of energy a patient has actually received within one hour — orally, enterally and parenterally. Continuous feeding is often charted this way: a tube feed or an infusion that runs for several hours gives one value for every hour. It is reported in kilocalories per hour (kcal/h). The total of 24 hours is another set (*Energy intake per 24 hours*), and so is the energy of a single administration (*Energy intake per administration*).\n\n## Included Concepts\n\n- *3006227 / 9053-0 — Calorie intake total 1 hour (LOINC)*: the total energy intake of one hour, from all sources; Measurement domain.\n\n## Mapping Notes\n\n- **One value per hour**: map a source that records the energy delivered per hour here, with one `measurement` record for every hour.\n- **Feeds and infusions with a duration**: a `measurement` record has one timestamp and no duration. A feed or an infusion recorded with a start, an end and its energy (or a rate) is therefore split into hourly values before mapping, each with the share of the energy that falls into its hour.\n- **No sum is needed first**: a source with hourly values can be mapped here as it is; the values do not have to be summed to a 24-hour total before mapping. A value that the source already records as a 24-hour total belongs to *Energy intake per 24 hours*.\n- **Other periods are not used**: LOINC also has the totals of 8, 10 and 12 hours (9054-8, 9055-5, 9056-3). They are not part of this set, whose dimension is kcal/h.\n- **SNOMED is not used**: *37206982 / 787787004 — Energy intake (SNOMED)* belongs to the Observation domain in OMOP. The set stays in the Measurement domain, like *Energy intake per 24 hours*.\n- Do **not** map the energy *requirement* (a target, not what was delivered) here — that is the *Energy requirement per 24 hours* set."
+      },
+      "fr": {
+        "name": "Apport énergétique par heure",
+        "category": "Autres",
+        "subcategory": "Nutrition",
+        "shortDescription": "Apport énergétique par heure — l’énergie réellement délivrée au patient en une heure, toutes voies confondues ; en kilocalories par heure (kcal/h).",
+        "longDescription": "## Définition et contexte clinique\n\nL’apport énergétique par heure est la quantité d’énergie réellement reçue par un patient en une heure — par voie orale, entérale et parentérale. La nutrition continue est souvent enregistrée ainsi : une nutrition par sonde ou une perfusion qui dure plusieurs heures donne une valeur pour chaque heure. Il s’exprime en kilocalories par heure (kcal/h). Le total sur 24 heures est un autre set (*Apport énergétique par 24 heures*), de même que l’énergie d’une administration unique (*Apport énergétique par administration*).\n\n## Concepts inclus\n\n- *3006227 / 9053-0 — Calorie intake total 1 hour (LOINC)* : l’apport énergétique total d’une heure, toutes sources confondues ; domaine Measurement.\n\n## Notes de mapping\n\n- **Une valeur par heure** : mapper ici une source qui enregistre l’énergie délivrée par heure, avec un enregistrement `measurement` pour chaque heure.\n- **Nutritions et perfusions avec une durée** : un enregistrement `measurement` a un seul horodatage et pas de durée. Une nutrition ou une perfusion enregistrée avec un début, une fin et son énergie (ou un débit) est donc découpée en valeurs horaires avant le mapping, chacune avec la part de l’énergie qui revient à son heure.\n- **Pas de somme préalable** : une source qui a des valeurs horaires peut être mappée ici telle quelle ; il n’est pas nécessaire de sommer les valeurs sur 24 heures avant le mapping. Une valeur que la source enregistre déjà comme total sur 24 heures relève du set *Apport énergétique par 24 heures*.\n- **Les autres périodes ne sont pas utilisées** : LOINC a aussi les totaux sur 8, 10 et 12 heures (9054-8, 9055-5, 9056-3). Ils ne font pas partie de ce set, dont la dimension est kcal/h.\n- **SNOMED n’est pas utilisé** : *37206982 / 787787004 — Energy intake (SNOMED)* appartient au domaine Observation dans OMOP. Le set reste dans le domaine Measurement, comme *Apport énergétique par 24 heures*.\n- Ne **pas** mapper ici le *besoin* énergétique (une cible, pas ce qui a été délivré) — c’est le set *Besoin énergétique par 24 heures*."
+      }
+    },
+    "createdByDetails": {
+      "firstName": "Gregor",
+      "lastName": "Lichtner",
+      "affiliation": "Universitätsmedizin Greifswald",
+      "profession": "Medical Informatics",
+      "orcid": "0000-0002-5890-1958"
+    },
+    "reviews": [],
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-15",
+        "author": "Gregor Lichtner",
+        "message": "Initial version: LOINC Calorie intake total 1 hour (3006227). Energy intake per 24 hours (286) has the 24-hour totals only; a source that records the energy per hour, or feeds and infusions with a duration, had no concept set to be mapped to without summing first."
+      }
+    ],
+    "distributionStats": null
+  }
+}

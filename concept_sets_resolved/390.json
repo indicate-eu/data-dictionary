@@ -1,0 +1,18 @@
+{
+  "conceptSetId": 390,
+  "vocabularyVersion": {
+    "release": "v5.0 29-AUG-26",
+    "LOINC": "LOINC 2.82"
+  },
+  "resolvedConcepts": [
+    {
+      "conceptId": 3006227,
+      "conceptName": "Calorie intake total 1 hour",
+      "vocabularyId": "LOINC",
+      "domainId": "Measurement",
+      "conceptClassId": "Clinical Observation",
+      "conceptCode": "9053-0",
+      "standardConcept": "S"
+    }
+  ]
+}

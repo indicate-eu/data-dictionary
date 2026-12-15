@@ -14,7 +14,7 @@
   },
   "createdBy": "Falk von Dincklage",
   "createdDate": "2024-12-01",
-  "modifiedDate": "2026-11-18",
+  "modifiedDate": "2026-12-15",
   "groups": [
     {
       "id": "group-default",
@@ -119,10 +119,6 @@
         {
           "id": 285,
           "version": "1.1.0"
-        },
-        {
-          "id": 286,
-          "version": "1.2.0"
         },
         {
           "id": 287,
@@ -408,6 +404,32 @@
         },
         {
           "id": 389,
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "group-energy-intake",
+      "translations": {
+        "en": {
+          "name": "Energy intake"
+        },
+        "fr": {
+          "name": "Apport énergétique"
+        }
+      },
+      "rule": "at_least_one",
+      "conceptSets": [
+        {
+          "id": 286,
+          "version": "1.2.0"
+        },
+        {
+          "id": 390,
+          "version": "1.0.0"
+        },
+        {
+          "id": 391,
           "version": "1.0.0"
         }
       ]

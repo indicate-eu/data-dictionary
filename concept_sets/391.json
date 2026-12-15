@@ -1,0 +1,84 @@
+{
+  "id": 391,
+  "name": "Energy intake per administration",
+  "description": "Energy intake per administration — the energy actually delivered to the patient by a single administration (a meal, a bolus, a supplement), without a fixed period; in kilocalories (kcal).",
+  "version": "1.0.0",
+  "createdBy": "Gregor Lichtner",
+  "createdDate": "2026-12-15",
+  "modifiedBy": "Gregor Lichtner",
+  "modifiedDate": "2026-12-15",
+  "createdByTool": null,
+  "expression": {
+    "items": [
+      {
+        "concept": {
+          "conceptId": 3007882,
+          "conceptName": "Calorie intake total",
+          "domainId": "Measurement",
+          "vocabularyId": "LOINC",
+          "conceptClassId": "Clinical Observation",
+          "standardConcept": "S",
+          "standardConceptCaption": "Standard",
+          "conceptCode": "9052-2",
+          "validStartDate": "1996-09-06",
+          "validEndDate": "2099-12-31",
+          "invalidReason": null,
+          "invalidReasonCaption": "Valid"
+        },
+        "isExcluded": false,
+        "includeDescendants": false,
+        "includeMapped": false
+      }
+    ]
+  },
+  "tags": [],
+  "metadata": {
+    "uniqueId": "3d936b01-db84-4e7a-9266-f18fffabe563",
+    "organization": {
+      "created": {
+        "name": "INDICATE Consortium",
+        "url": "https://indicate-eu.org"
+      },
+      "current": {
+        "name": "INDICATE Consortium",
+        "url": "https://indicate-eu.org"
+      }
+    },
+    "sourceRepo": "https://github.com/indicate-eu/data-dictionary",
+    "reviewStatus": "pending_review",
+    "origin": null,
+    "translations": {
+      "en": {
+        "name": "Energy intake per administration",
+        "category": "Other",
+        "subcategory": "Nutrition",
+        "shortDescription": "Energy intake per administration — the energy actually delivered to the patient by a single administration (a meal, a bolus, a supplement), without a fixed period; in kilocalories (kcal).",
+        "longDescription": "## Definition & Clinical Context\n\nEnergy intake per administration is the amount of energy a patient has actually received with one administration — a meal, a bolus of tube feed, an oral supplement. It has no fixed period: the value is the energy of that administration. It is reported in kilocalories (kcal); some systems use kilojoules (kJ), with a registered conversion (1 kcal = 4.184 kJ). The totals of fixed periods are other sets (*Energy intake per hour*, *Energy intake per 24 hours*).\n\n## Included Concepts\n\n- *3007882 / 9052-2 — Calorie intake total (LOINC)*: the total energy intake without a fixed period; Measurement domain.\n\n## Mapping Notes\n\n- **One value per administration**: map the energy of a single administration here, as a `measurement` record at the time of the administration.\n- **An amount, in kcal**: LOINC defines 9052-2 as an energy rate at a point in time (property Power, Energy/Time; time aspect Point in time). The OMOP vocabulary has no standard concept of the Measurement domain for an amount of energy intake without a period, so this set uses 9052-2 for the amount of one administration, and its unit is kcal.\n- **Feeds and infusions with a duration** belong to *Energy intake per hour*, split into hourly values: a `measurement` record has no duration, and an amount delivered over many hours would otherwise stand at a single point in time.\n- **24-hour totals** that the source already records belong to *Energy intake per 24 hours*.\n- **SNOMED is not used**: *37206982 / 787787004 — Energy intake (SNOMED)* belongs to the Observation domain in OMOP. The set stays in the Measurement domain, like *Energy intake per 24 hours*.\n- Do **not** map the energy *requirement* (a target, not what was delivered) here — that is the *Energy requirement per 24 hours* set."
+      },
+      "fr": {
+        "name": "Apport énergétique par administration",
+        "category": "Autres",
+        "subcategory": "Nutrition",
+        "shortDescription": "Apport énergétique par administration — l’énergie réellement délivrée au patient par une administration unique (un repas, un bolus, un complément), sans période fixe ; en kilocalories (kcal).",
+        "longDescription": "## Définition et contexte clinique\n\nL’apport énergétique par administration est la quantité d’énergie réellement reçue par un patient lors d’une administration — un repas, un bolus de nutrition par sonde, un complément oral. Il n’a pas de période fixe : la valeur est l’énergie de cette administration. Il s’exprime en kilocalories (kcal) ; certains systèmes utilisent des kilojoules (kJ), avec une conversion enregistrée (1 kcal = 4,184 kJ). Les totaux sur des périodes fixes sont d’autres sets (*Apport énergétique par heure*, *Apport énergétique par 24 heures*).\n\n## Concepts inclus\n\n- *3007882 / 9052-2 — Calorie intake total (LOINC)* : l’apport énergétique total sans période fixe ; domaine Measurement.\n\n## Notes de mapping\n\n- **Une valeur par administration** : mapper ici l’énergie d’une administration unique, sous forme d’enregistrement `measurement` à l’heure de l’administration.\n- **Une quantité, en kcal** : LOINC définit 9052-2 comme un débit d’énergie à un instant donné (propriété Power, Energy/Time ; aspect temporel Point in time). Le vocabulaire OMOP n’a pas de concept standard du domaine Measurement pour une quantité d’énergie apportée sans période ; ce set utilise donc 9052-2 pour la quantité d’une administration, et son unité est kcal.\n- **Les nutritions et perfusions avec une durée** relèvent du set *Apport énergétique par heure*, découpées en valeurs horaires : un enregistrement `measurement` n’a pas de durée, et une quantité délivrée sur de nombreuses heures se trouverait sinon à un seul instant.\n- **Les totaux sur 24 heures** que la source enregistre déjà relèvent du set *Apport énergétique par 24 heures*.\n- **SNOMED n’est pas utilisé** : *37206982 / 787787004 — Energy intake (SNOMED)* appartient au domaine Observation dans OMOP. Le set reste dans le domaine Measurement, comme *Apport énergétique par 24 heures*.\n- Ne **pas** mapper ici le *besoin* énergétique (une cible, pas ce qui a été délivré) — c’est le set *Besoin énergétique par 24 heures*."
+      }
+    },
+    "createdByDetails": {
+      "firstName": "Gregor",
+      "lastName": "Lichtner",
+      "affiliation": "Universitätsmedizin Greifswald",
+      "profession": "Medical Informatics",
+      "orcid": "0000-0002-5890-1958"
+    },
+    "reviews": [],
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-12-15",
+        "author": "Gregor Lichtner",
+        "message": "Initial version: LOINC Calorie intake total (3007882). Energy intake per 24 hours (286) has the 24-hour totals only; the energy of a single administration without a fixed period had no concept set to be mapped to."
+      }
+    ],
+    "distributionStats": null
+  }
+}
