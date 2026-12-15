@@ -1,0 +1,18 @@
+{
+  "conceptSetId": 391,
+  "vocabularyVersion": {
+    "release": "v5.0 29-AUG-26",
+    "LOINC": "LOINC 2.82"
+  },
+  "resolvedConcepts": [
+    {
+      "conceptId": 3007882,
+      "conceptName": "Calorie intake total",
+      "vocabularyId": "LOINC",
+      "domainId": "Measurement",
+      "conceptClassId": "Clinical Observation",
+      "conceptCode": "9052-2",
+      "standardConcept": "S"
+    }
+  ]
+}

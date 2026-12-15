@@ -36969,5 +36969,27 @@
     "recommendedUnitName": "centimeter watercolumn",
     "recommendedUnitCode": "cm[H2O]",
     "recommendedUnitVocabularyId": "UCUM"
+  },
+  {
+    "conceptId": 3006227,
+    "conceptName": "Calorie intake total 1 hour",
+    "conceptCode": "9053-0",
+    "vocabularyId": "LOINC",
+    "domainId": "Measurement",
+    "recommendedUnitConceptId": 710213,
+    "recommendedUnitName": "kilocalorie per hour",
+    "recommendedUnitCode": "kcal/h",
+    "recommendedUnitVocabularyId": "UCUM"
+  },
+  {
+    "conceptId": 3007882,
+    "conceptName": "Calorie intake total",
+    "conceptCode": "9052-2",
+    "vocabularyId": "LOINC",
+    "domainId": "Measurement",
+    "recommendedUnitConceptId": 710194,
+    "recommendedUnitName": "kilocalorie",
+    "recommendedUnitCode": "kcal",
+    "recommendedUnitVocabularyId": "UCUM"
   }
 ]
