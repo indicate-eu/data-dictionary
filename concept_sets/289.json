@@ -2,11 +2,11 @@
   "id": 289,
   "name": "Consultation with patient",
   "description": "Consultation in which the intensive care physician talks with the patient or their relatives about the planned care; recorded as an event.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "createdBy": "Boris Delange",
   "createdDate": "2026-02-12",
-  "modifiedBy": "Boris Delange",
-  "modifiedDate": "2026-11-14",
+  "modifiedBy": "Gregor Lichtner",
+  "modifiedDate": "2026-12-17",
   "createdByTool": "INDICATE Data Dictionary (Web) v1.0.0",
   "expression": {
     "items": [
@@ -66,6 +66,25 @@
         "isExcluded": false,
         "includeDescendants": false,
         "includeMapped": false
+      },
+      {
+        "concept": {
+          "conceptId": 4247376,
+          "conceptName": "Discussion about care plan with family",
+          "domainId": "Observation",
+          "vocabularyId": "SNOMED",
+          "conceptClassId": "Context-dependent",
+          "standardConcept": "S",
+          "standardConceptCaption": "Standard",
+          "conceptCode": "406140001",
+          "validStartDate": "2004-01-31",
+          "validEndDate": "2099-12-31",
+          "invalidReason": null,
+          "invalidReasonCaption": "Valid"
+        },
+        "isExcluded": false,
+        "includeDescendants": false,
+        "includeMapped": false
       }
     ]
   },
@@ -91,14 +110,14 @@
         "category": "Other",
         "subcategory": "Other",
         "shortDescription": "Consultation in which the intensive care physician talks with the patient or their relatives about the planned care; recorded as an event.",
-        "longDescription": "## Definition & Clinical Context\n\nThis set captures a consultation between the intensive care physician and the patient — or, when the patient cannot take part, their relatives — in which the physician informs them about the planned care and discusses it with them. In the ICU this conversation is a key step of advance care planning, alongside documenting an agreed care plan and a surrogate decision maker. It is recorded as an event (it happened at a given time), not as a numeric measurement.\n\n## Included Concepts\n\nThe set lists three SNOMED concepts explicitly, without descendants. All three belong to the Observation domain in OMOP, although SNOMED classifies them as procedures.\n\n- *37164964 / 1237136005 — Consultation with patient (SNOMED)*: the generic consultation; the default.\n- *37168078 / 1269515004 — Face to face consultation with patient (SNOMED)*: the consultation held in person.\n- *4089048 / 185387006 — New patient consultation (SNOMED)*: the first consultation with a patient.\n\n## Mapping Notes\n\n- **Default concept**: *37164964 / 1237136005 — Consultation with patient*. Map to *37168078 — Face to face consultation with patient* or *4089048 — New patient consultation* only when the source documents it.\n- **A documented conversation, not a visit**: the ICU stay itself, and encounters with a given specialty, belong to `visit_occurrence` / `visit_detail`. Map here only an explicitly documented consultation with the patient or their relatives, as an `observation` record."
+        "longDescription": "## Definition & Clinical Context\n\nThis set captures a consultation between the intensive care physician and the patient — or, when the patient cannot take part, their relatives — in which the physician informs them about the planned care and discusses it with them. In the ICU this conversation is a key step of advance care planning, alongside documenting an agreed care plan and a surrogate decision maker. It is recorded as an event (it happened at a given time), not as a numeric measurement.\n\n## Included Concepts\n\nThe set lists four SNOMED concepts explicitly, without descendants. All four belong to the Observation domain in OMOP, although SNOMED classifies the three consultations as procedures.\n\n- *37164964 / 1237136005 — Consultation with patient (SNOMED)*: the generic consultation; the default.\n- *37168078 / 1269515004 — Face to face consultation with patient (SNOMED)*: the consultation held in person.\n- *4089048 / 185387006 — New patient consultation (SNOMED)*: the first consultation with a patient.\n- *4247376 / 406140001 — Discussion about care plan with family (SNOMED)*: the conversation held with the relatives.\n\n## Mapping Notes\n\n- **Default concept**: *37164964 / 1237136005 — Consultation with patient*. Map to *37168078 — Face to face consultation with patient* or *4089048 — New patient consultation* only when the source documents it.\n- **Conversation with the relatives**: map to *4247376 / 406140001 — Discussion about care plan with family* when the source documents that the physician discussed the care with the relatives. A notification of the family, or a talk between the family and the nursing staff, is not mapped here.\n- **A documented conversation, not a visit**: the ICU stay itself, and encounters with a given specialty, belong to `visit_occurrence` / `visit_detail`. Map here only an explicitly documented consultation with the patient or their relatives, as an `observation` record."
       },
       "fr": {
         "name": "Consultation avec le patient",
         "category": "Autres",
         "subcategory": "Autres",
         "shortDescription": "Consultation au cours de laquelle le réanimateur échange avec le patient ou ses proches sur le projet de soins ; enregistrée comme un événement.",
-        "longDescription": "## Définition et contexte clinique\n\nCe set capture une consultation entre le réanimateur et le patient — ou, lorsque le patient ne peut y prendre part, ses proches — au cours de laquelle le médecin les informe du projet de soins et en discute avec eux. En réanimation, cet échange est une étape clé de la planification anticipée des soins, aux côtés de la documentation d’un projet de soins convenu et d’une personne de confiance. Il est enregistré comme un événement (il a eu lieu à un instant donné), non comme une mesure numérique.\n\n## Concepts inclus\n\nLe set liste explicitement trois concepts SNOMED, sans descendants. Tous trois appartiennent au domaine Observation dans OMOP, bien que SNOMED les classe comme des procédures.\n\n- *37164964 / 1237136005 — Consultation with patient (SNOMED)* : la consultation générique, à utiliser par défaut.\n- *37168078 / 1269515004 — Face to face consultation with patient (SNOMED)* : la consultation en présentiel.\n- *4089048 / 185387006 — New patient consultation (SNOMED)* : la première consultation avec un patient.\n\n## Notes de mapping\n\n- **Concept par défaut** : *37164964 / 1237136005 — Consultation with patient*. Ne mapper vers *37168078 — Face to face consultation with patient* ou *4089048 — New patient consultation* que si la source le documente.\n- **Un échange documenté, pas une venue** : le séjour en réanimation lui-même, et les rencontres avec une spécialité donnée, relèvent de `visit_occurrence` / `visit_detail`. Ne mapper ici qu’une consultation explicitement documentée avec le patient ou ses proches, sous forme d’enregistrement `observation`."
+        "longDescription": "## Définition et contexte clinique\n\nCe set capture une consultation entre le réanimateur et le patient — ou, lorsque le patient ne peut y prendre part, ses proches — au cours de laquelle le médecin les informe du projet de soins et en discute avec eux. En réanimation, cet échange est une étape clé de la planification anticipée des soins, aux côtés de la documentation d’un projet de soins convenu et d’une personne de confiance. Il est enregistré comme un événement (il a eu lieu à un instant donné), non comme une mesure numérique.\n\n## Concepts inclus\n\nLe set liste explicitement quatre concepts SNOMED, sans descendants. Tous les quatre appartiennent au domaine Observation dans OMOP, bien que SNOMED classe les trois consultations comme des procédures.\n\n- *37164964 / 1237136005 — Consultation with patient (SNOMED)* : la consultation générique, à utiliser par défaut.\n- *37168078 / 1269515004 — Face to face consultation with patient (SNOMED)* : la consultation en présentiel.\n- *4089048 / 185387006 — New patient consultation (SNOMED)* : la première consultation avec un patient.\n- *4247376 / 406140001 — Discussion about care plan with family (SNOMED)* : l’échange mené avec les proches.\n\n## Notes de mapping\n\n- **Concept par défaut** : *37164964 / 1237136005 — Consultation with patient*. Ne mapper vers *37168078 — Face to face consultation with patient* ou *4089048 — New patient consultation* que si la source le documente.\n- **Échange avec les proches** : mapper vers *4247376 / 406140001 — Discussion about care plan with family* lorsque la source documente que le médecin a discuté du projet de soins avec les proches. Une simple information de la famille, ou un échange entre la famille et l’équipe infirmière, ne se mappe pas ici.\n- **Un échange documenté, pas une venue** : le séjour en réanimation lui-même, et les rencontres avec une spécialité donnée, relèvent de `visit_occurrence` / `visit_detail`. Ne mapper ici qu’une consultation explicitement documentée avec le patient ou ses proches, sous forme d’enregistrement `observation`."
       }
     },
     "createdByDetails": {
@@ -149,6 +168,12 @@
         "date": "2026-10-23",
         "author": "Gregor Lichtner",
         "message": "Restrict to 37164964, 37168078 and 4089048 (issue #22)."
+      },
+      {
+        "version": "1.3.0",
+        "date": "2026-12-17",
+        "author": "Gregor Lichtner",
+        "message": "Add 4247376 Discussion about care plan with family. The set covers the consultation with the patient or their relatives, but had no concept for the conversation held with the relatives."
       }
     ],
     "distributionStats": null

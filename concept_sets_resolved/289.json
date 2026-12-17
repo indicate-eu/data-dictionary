@@ -15,6 +15,15 @@
       "standardConcept": "S"
     },
     {
+      "conceptId": 4247376,
+      "conceptName": "Discussion about care plan with family",
+      "vocabularyId": "SNOMED",
+      "domainId": "Observation",
+      "conceptClassId": "Context-dependent",
+      "conceptCode": "406140001",
+      "standardConcept": "S"
+    },
+    {
       "conceptId": 37164964,
       "conceptName": "Consultation with patient",
       "vocabularyId": "SNOMED",
