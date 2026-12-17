@@ -6,11 +6,11 @@
   "resolvedConcepts": [
     {
       "conceptId": 2100000009,
-      "conceptName": "Contraindication to enteral feeding",
+      "conceptName": "Contraindication to feeding",
       "vocabularyId": "INDICATE",
       "domainId": "Observation",
       "conceptClassId": "Context-dependent",
-      "conceptCode": "contraindication-to-enteral-feeding",
+      "conceptCode": "contraindication-to-feeding",
       "standardConcept": ""
     }
   ]

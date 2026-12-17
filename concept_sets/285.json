@@ -1,25 +1,25 @@
 {
   "id": 285,
-  "name": "Contraindication to enteral feeding",
-  "description": "Contraindication to enteral feeding — a documented reason enteral (tube) feeding must not be given; recorded as a flag.",
-  "version": "1.1.0",
+  "name": "Contraindication to feeding",
+  "description": "Contraindication to feeding — a documented reason the patient must not be fed by any route, enteral or parenteral; recorded as a flag.",
+  "version": "1.2.0",
   "createdBy": "Boris Delange",
   "createdDate": "2026-02-12",
-  "modifiedBy": "Boris Delange",
-  "modifiedDate": "2026-06-11",
+  "modifiedBy": "Gregor Lichtner",
+  "modifiedDate": "2026-12-17",
   "createdByTool": "INDICATE Data Dictionary (Web) v1.0.0",
   "expression": {
     "items": [
       {
         "concept": {
           "conceptId": 2100000009,
-          "conceptName": "Contraindication to enteral feeding",
+          "conceptName": "Contraindication to feeding",
           "domainId": "Observation",
           "vocabularyId": "INDICATE",
           "conceptClassId": "Context-dependent",
           "standardConcept": "",
           "standardConceptCaption": "Non-standard",
-          "conceptCode": "contraindication-to-enteral-feeding",
+          "conceptCode": "contraindication-to-feeding",
           "validStartDate": "2026-06-11",
           "validEndDate": "2099-12-31",
           "invalidReason": null,
@@ -49,18 +49,18 @@
     "origin": null,
     "translations": {
       "en": {
-        "name": "Contraindication to enteral feeding",
+        "name": "Contraindication to feeding",
         "category": "Other",
         "subcategory": "Nutrition",
-        "shortDescription": "Contraindication to enteral feeding — a documented reason enteral (tube) feeding must not be given; recorded as a flag.",
-        "longDescription": "## Definition & Clinical Context\n\nThis set captures the fact that, at a given time, enteral (tube) feeding is contraindicated for the patient — for example because of bowel obstruction, ischaemia, severe ileus, or an unprotected airway. It is a documented flag (present / recorded), not a numeric measurement, and is used to explain why a patient is on parenteral nutrition or is being kept nil-by-mouth.\n\nThere is **no standard SNOMED or LOINC concept** for \"contraindication to enteral feeding\" specifically (SNOMED only has the generic *Medical contraindication to procedure*). To represent this variable precisely without pulling in unrelated contraindications, the set uses a single **local INDICATE concept**.\n\n## Included Concepts\n\n- *2100000009 / contraindication-to-enteral-feeding — Contraindication to enteral feeding (INDICATE)*: a local concept created because no standard term exists. Custom concepts use the INDICATE vocabulary and are non-standard by definition.\n\n## Mapping Notes\n\n- Map any documented contraindication to enteral / tube feeding to *2100000009 / contraindication-to-enteral-feeding* (INDICATE).\n- Treat it as a flag (recorded = contraindication present); the specific reason, if captured, is a separate observation.\n- Do **not** map generic \"contraindication to procedure\" records here unless the source makes clear the procedure is enteral feeding."
+        "shortDescription": "Contraindication to feeding — a documented reason the patient must not be fed by any route, enteral or parenteral; recorded as a flag.",
+        "longDescription": "## Definition & Clinical Context\n\nThis set captures the fact that, at a given time, feeding is contraindicated for the patient whatever the route, enteral or parenteral — for example in shock or acidosis. It is a documented flag (present / recorded), not a numeric measurement, and is used to explain why a patient receives no nutrition.\n\nA contraindication to the enteral route alone (for example bowel obstruction or severe ileus) is not covered: such a patient can still be fed parenterally.\n\nThere is **no standard SNOMED or LOINC concept** for \"contraindication to feeding\" specifically (SNOMED only has the generic *Medical contraindication to procedure*). To represent this variable precisely without pulling in unrelated contraindications, the set uses a single **local INDICATE concept**.\n\n## Included Concepts\n\n- *2100000009 / contraindication-to-feeding — Contraindication to feeding (INDICATE)*: a local concept created because no standard term exists. Custom concepts use the INDICATE vocabulary and are non-standard by definition. Up to v1.1.0 the concept was named *Contraindication to enteral feeding* (code `contraindication-to-enteral-feeding`); the concept ID is unchanged.\n\n## Mapping Notes\n\n- Map any documented contraindication to feeding, whatever the route, to *2100000009 / contraindication-to-feeding* (INDICATE).\n- Treat it as a flag (recorded = contraindication present); the specific reason, if captured, is a separate observation.\n- Do **not** map a contraindication to enteral (tube) feeding alone here.\n- Do **not** map generic \"contraindication to procedure\" records here unless the source makes clear the procedure is feeding."
       },
       "fr": {
-        "name": "Contre-indication à la nutrition entérale",
+        "name": "Contre-indication à la nutrition",
         "category": "Autres",
         "subcategory": "Nutrition",
-        "shortDescription": "Contre-indication à la nutrition entérale — raison documentée empêchant la nutrition entérale (par sonde) ; enregistrée comme indicateur.",
-        "longDescription": "## Définition et contexte clinique\n\nCe jeu capture le fait qu'à un instant donné la nutrition entérale (par sonde) est contre-indiquée pour le patient — par exemple en cas d'occlusion intestinale, d'ischémie, d'iléus sévère ou de voie aérienne non protégée. Il s'agit d'un indicateur documenté (présent / enregistré), non d'une mesure numérique, servant à expliquer pourquoi un patient est sous nutrition parentérale ou maintenu à jeun.\n\nIl n'existe **aucun concept standard SNOMED ou LOINC** spécifique pour « contre-indication à la nutrition entérale » (SNOMED ne propose que le générique *Medical contraindication to procedure*). Pour représenter précisément cette variable sans inclure de contre-indications sans rapport, le jeu utilise un unique **concept local INDICATE**.\n\n## Concepts inclus\n\n- *2100000009 / contraindication-to-enteral-feeding — Contraindication to enteral feeding (INDICATE)* : concept local créé faute de terme standard existant. Les concepts personnalisés utilisent le vocabulaire INDICATE et sont non standards par définition.\n\n## Notes de mapping\n\n- Mapper toute contre-indication documentée à la nutrition entérale / par sonde vers *2100000009 / contraindication-to-enteral-feeding* (INDICATE).\n- Le traiter comme un indicateur (enregistré = contre-indication présente) ; la raison précise, si elle est saisie, relève d'une observation distincte.\n- Ne **pas** mapper ici les enregistrements génériques « contre-indication à un acte » sauf si la source précise que l'acte est la nutrition entérale."
+        "shortDescription": "Contre-indication à la nutrition — raison documentée empêchant de nourrir le patient, quelle que soit la voie (entérale ou parentérale) ; enregistrée comme indicateur.",
+        "longDescription": "## Définition et contexte clinique\n\nCe jeu capture le fait qu'à un instant donné la nutrition est contre-indiquée pour le patient, quelle que soit la voie (entérale ou parentérale) — par exemple en cas d'état de choc ou d'acidose. Il s'agit d'un indicateur documenté (présent / enregistré), non d'une mesure numérique, servant à expliquer pourquoi un patient ne reçoit aucune nutrition.\n\nUne contre-indication à la seule voie entérale (par exemple une occlusion intestinale ou un iléus sévère) n'en fait pas partie : le patient peut encore être nourri par voie parentérale.\n\nIl n'existe **aucun concept standard SNOMED ou LOINC** spécifique pour « contre-indication à la nutrition » (SNOMED ne propose que le générique *Medical contraindication to procedure*). Pour représenter précisément cette variable sans inclure de contre-indications sans rapport, le jeu utilise un unique **concept local INDICATE**.\n\n## Concepts inclus\n\n- *2100000009 / contraindication-to-feeding — Contraindication to feeding (INDICATE)* : concept local créé faute de terme standard existant. Les concepts personnalisés utilisent le vocabulaire INDICATE et sont non standards par définition. Jusqu'à la v1.1.0, le concept s'appelait *Contraindication to enteral feeding* (code `contraindication-to-enteral-feeding`) ; l'identifiant du concept est inchangé.\n\n## Notes de mapping\n\n- Mapper toute contre-indication documentée à la nutrition, quelle que soit la voie, vers *2100000009 / contraindication-to-feeding* (INDICATE).\n- Le traiter comme un indicateur (enregistré = contre-indication présente) ; la raison précise, si elle est saisie, relève d'une observation distincte.\n- Ne **pas** mapper ici une contre-indication à la seule nutrition entérale (par sonde).\n- Ne **pas** mapper ici les enregistrements génériques « contre-indication à un acte » sauf si la source précise que l'acte est la nutrition."
       }
     },
     "createdByDetails": {
@@ -92,6 +92,12 @@
         "date": "2026-06-11",
         "author": "Boris Delange",
         "message": "No standard SNOMED/LOINC concept exists; replaced the incorrect placeholders (Medical contraindication to procedure, contraindication to ear syringing) with a local INDICATE concept 'Contraindication to enteral feeding'. Added description. Moved to pending review."
+      },
+      {
+        "version": "1.2.0",
+        "date": "2026-12-17",
+        "author": "Gregor Lichtner",
+        "message": "Renamed from Contraindication to enteral feeding to Contraindication to feeding. QI03 (Feeding) counts the energy intake by any route, so what excludes a period is a contraindication to feeding whatever the route (umg-minai/indicate-qi-definitions#11). Name and code of the custom concept 2100000009 changed with it; the concept ID is unchanged."
       }
     ],
     "distributionStats": null
